@@ -19,3 +19,4 @@ This contract serves as the backbone for a Web3 API economy. It provides two cor
 ## Deployed Smart Contract Link
 **Network:** Stellar Testnet  
 **Contract ID:** `CAP2CSG2PT6CCZPIWPO3MJHEXFTPII2G5IGVYWEFJMOET7O47HK34HVG`
+<img width="1914" height="871" alt="Screenshot 2026-03-27 134109" src="https://github.com/user-attachments/assets/62edaf7c-7f9c-4426-bc2e-463122f2d68b" />
